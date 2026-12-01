@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp", "WebShopApp\WebShopApp.csproj", "{3F86AAB8-9FB7-4D86-B1D4-95FB78EAA945}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp.Infrastructure", "WebShopApp.Infrastructure\WebShopApp.Infrastructure.csproj", "{BF2644DE-5E8A-409D-BAA9-19601A08EFE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp.Core", "WebShopApp.Core\WebShopApp.Core.csproj", "{BB0529C1-EE40-4F36-B588-705E3D00F0B1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{3F86AAB8-9FB7-4D86-B1D4-95FB78EAA945}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3F86AAB8-9FB7-4D86-B1D4-95FB78EAA945}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3F86AAB8-9FB7-4D86-B1D4-95FB78EAA945}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF2644DE-5E8A-409D-BAA9-19601A08EFE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF2644DE-5E8A-409D-BAA9-19601A08EFE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF2644DE-5E8A-409D-BAA9-19601A08EFE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF2644DE-5E8A-409D-BAA9-19601A08EFE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB0529C1-EE40-4F36-B588-705E3D00F0B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB0529C1-EE40-4F36-B588-705E3D00F0B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB0529C1-EE40-4F36-B588-705E3D00F0B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB0529C1-EE40-4F36-B588-705E3D00F0B1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
